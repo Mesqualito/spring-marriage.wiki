@@ -10,7 +10,7 @@ Every guest should be able to confirm his invitation and to add suggestions for 
 
 Guests may be organized in groups (family, carpool, collective hotel reservation...). Guests may be able to propose selfmade food (cakes, salads...) or ideas for entertaining kids, collective games and other ... They should be able message to guests or guest-groups (without the knowledge of the hosts)
 
-Hosts should have a daily wedding organizing diary, with the possibility to show entries to all/groups/none.
+Hosts should have a daily wedding organizing diary, with the possibility to show entries to all/groups/none. There should be a page for announcements to individual divisions (food, drinks, non-alcoholic and alcoholic, entertainment...) A task list with calendar function may help to get all things done.
 
 Groups may have their own startpage, e.g. for bands or service staff to control who will bring which equipment, a time scheduler... 
 Hopefully my learning curve is steep enough to get this app ready in time - after all this years sneaking around Java, Groovy, HTML5, Bootstrap, jQuery, Angular and a lot of crappy proprietary software I have to work with in companies.
